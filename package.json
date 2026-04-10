@@ -1,6 +1,6 @@
 {
   "name": "plot-builder",
-  "publisher": "plot-builder",
+  "publisher": "VaijayanthSheri",
   "displayName": "Plot Builder for Jupyter",
   "description": "Visual UI for generating plotting code from pandas DataFrames in Jupyter",
   "version": "0.1.0",
