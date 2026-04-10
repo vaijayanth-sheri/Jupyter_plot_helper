@@ -1,0 +1,8 @@
+node_modules/**
+src/**
+tsconfig.json
+webpack.config.js
+.gitignore
+projectinfo.md
+package-lock.json
+*.vsix
